@@ -103,6 +103,8 @@
   .buy ol { margin: 0 0 14px; padding-left: 20px; color: var(--muted); font-size: 14px; }
   .buy li { margin: 4px 0; }
   .btn-paypal { background: #ffc439; color: #111; }
+  .buy .pay { display: flex; flex-wrap: wrap; gap: 10px; }
+  .buy .refund { margin: 14px 0 0; color: var(--muted); font-size: 14px; }
 
   /* Instalación */
   .install { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
@@ -253,7 +255,8 @@
         </div>
         <div class="plan premium">
           <h3>Premium</h3>
-          <div class="price">USD 4,99 <small>pago único</small></div>
+          <div class="price">USD 4,99 <small>1 equipo</small></div>
+          <div class="price">USD 9,99 <small>3 equipos</small></div>
           <ul>
             <li>Todo lo de la versión gratuita</li>
             <li>Modo sencillo: abre directo en favoritos o en el último canal (ideal para personas mayores)</li>
@@ -268,11 +271,15 @@
             <h4>Cómo comprar</h4>
             <ol>
               <li>Pague por PayPal (o envíe el pago a <strong>jluismacasp@gmail.com</strong>).</li>
-              <li>En la app abra <strong>Premium</strong> y copie el código del dispositivo.</li>
-              <li>Envíe ese código y el comprobante a <a href="mailto:jluismp2023@gmail.com?subject=Visnora%20Premium">jluismp2023@gmail.com</a>.</li>
-              <li>Escriba en la app el código de activación que recibirá por correo.</li>
+              <li>En la app abra <strong>Premium</strong> y copie el código del dispositivo. Para el paquete de 3 equipos, copie el código de cada uno.</li>
+              <li>Envíe el código (o los tres) y el comprobante a <a href="mailto:jluismp2023@gmail.com?subject=Visnora%20Premium">jluismp2023@gmail.com</a>.</li>
+              <li>Escriba en cada equipo el código de activación que recibirá por correo.</li>
             </ol>
-            <a class="btn btn-paypal" href="https://paypal.me/jluismacasp/4.99USD">Pagar USD 4,99 con PayPal</a>
+            <div class="pay">
+              <a class="btn btn-paypal" href="https://paypal.me/jluismacasp/4.99USD">1 equipo: USD 4,99 con PayPal</a>
+              <a class="btn btn-paypal" href="https://paypal.me/jluismacasp/9.99USD">3 equipos: USD 9,99 con PayPal</a>
+            </div>
+            <p class="refund">Pruebe Premium gratis 7 días antes de comprar. <a href="#reembolso">Política de reembolso</a></p>
           </div>
         </div>
       </div>
@@ -321,7 +328,8 @@
       <details><summary>¿Visnora incluye canales o películas?</summary><p>No. Visnora es solo un reproductor. Necesita los datos de un servicio Xtream Codes o una lista M3U que usted haya contratado.</p></details>
       <details><summary>¿Qué datos necesito para entrar?</summary><p>La dirección del servidor, el usuario y la contraseña que le entrega su proveedor. El nombre de la lista es opcional.</p></details>
       <details><summary>¿Tiene anuncios?</summary><p>No, ni la versión gratuita ni la Premium.</p></details>
-      <details><summary>¿Premium sirve en varios dispositivos?</summary><p>Cada código de activación vale para un dispositivo. Para otro teléfono, TV o PC se necesita otro código.</p></details>
+      <details><summary>¿Premium sirve en varios dispositivos?</summary><p>Cada código de activación vale para un dispositivo. Para otro teléfono, TV o PC se necesita otro código. El paquete de 3 equipos cuesta USD 9,99 e incluye tres códigos.</p></details>
+      <details id="reembolso" open><summary>¿Hay reembolsos?</summary><p>Pruebe Premium gratis durante 7 días antes de comprar. Si su código de activación no funciona y no podemos resolverlo, le devolvemos el pago. No se hacen reembolsos por fallas del servicio o la lista que usted haya contratado.</p></details>
       <details><summary>¿Qué pasa si reinstalo la app?</summary><p>Vuelva a escribir el mismo código de activación en la pantalla Premium. Si cambia de equipo, escriba al correo de contacto.</p></details>
       <details><summary>¿Es seguro instalar el APK?</summary><p>El APK está firmado por el desarrollador y se publica solo en esta página. No pide permisos de contactos, cámara ni ubicación.</p></details>
       <details><summary>¿Dónde quedan mis datos?</summary><p>En su dispositivo. La app se conecta únicamente al servidor que usted configura. Lea la <a href="privacidad.html">política de privacidad</a>.</p></details>
